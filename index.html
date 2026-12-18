@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijael Munarriz</title>
+  <meta name="description" content="Portfolio di Brand Designer & Art Director per agenzie creative, studi e brand internazionali. Sistemi di identità visiva, direzione artistica ed esperienze digitali.">
+
+  <!-- Google Fonts: Syne (Display), Inter Tight (Body), Inter & IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-preloader" id="site-preloader" aria-hidden="true">
+  <div class="preloader-loader" id="preloader-loader">
+    <!-- Livello testo base bianco su fondo bordeaux -->
+    <div class="preloader-copy preloader-copy--base">
+      <span class="preloader-meta-left">CARICAMENTO</span>
+      <div class="preloader-brand">
+        <span>MIJAEL</span>
+        <span>MUNARRIZ</span>
+      </div>
+      <span class="preloader-meta-right" id="preloader-percent">0%</span>
+    </div>
+
+    <!-- Blocco arancione + onda morbida in salita -->
+    <div class="preloader-rise-wrap" id="preloader-rise-wrap">
+      <svg class="preloader-wave-svg" id="preloader-rise-wave" viewBox="0 0 2880 1200" preserveAspectRatio="none">
+        <path d="M 0 65 Q 180 0 360 65 T 720 65 T 1080 65 T 1440 65 T 1800 65 T 2160 65 T 2520 65 T 2880 65 L 2880 1200 L 0 1200 Z" fill="#F2A466" />
+      </svg>
+    </div>
+
+    <!-- Livello testo crema ritagliato lungo il livello dell'onda -->
+    <div class="preloader-text-mask" id="preloader-text-mask">
+      <div class="preloader-copy preloader-copy--reveal">
+        <span class="preloader-meta-left">CARICAMENTO</span>
+        <div class="preloader-brand">
+          <span>MIJAEL</span>
+          <span>MUNARRIZ</span>
+        </div>
+        <span class="preloader-meta-right" data-preloader-percent>0%</span>
+      </div>
+    </div>
+  </div>
+  <canvas class="preloader-split-canvas" id="preloader-split-canvas" aria-hidden="true"></canvas>
+</div>
+
+  <!-- Accessibilità: Skip link per navigazione da tastiera -->
+  <a href="#progetti" class="skip-link">Salta ai contenuti principali</a>
+
+  <!-- Cursore Magnetico Personalizzato (Dispositivi desktop/mouse) -->
+  <div class="custom-cursor" aria-hidden="true">
+    <span class="cursor-text">Esplora</span>
+  </div>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGAZIONE
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-link" aria-label="Torna all'inizio">
+        <span class="header-name-mask"><span class="brand-name">MIJAEL MUNARRIZ</span></span>
+        <span class="header-sub-mask"><span class="brand-role header-rise-item">Brand Design &bull; Art Direction</span></span>
+      </a>
+
+      <!-- Badge Stato Disponibilità -->
+      <span class="header-pill-mask">
+        <div class="status-pill header-rise-item" title="Stato di apertura a nuovi incarichi">
+          <span class="status-dot"></span>
+          <span>Disponibile per nuovi progetti &mdash; 2027</span>
+        </div>
+      </span>
+
+      <!-- Voci di Navigazione -->
+      <nav class="nav-wrapper" aria-label="Contatto">
+        <span class="header-pill-mask header-button-mask"><a href="#contatto" class="nav-cta header-rise-item">Scrivimi</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ==========================================================================
+         HERO SECTION (SCHERMO 1)
+         ========================================================================== -->
+    <section id="hero" class="hero">
+      <section class="organic-shape-section">
+        <svg class="organic-shape-bg" viewBox="0 0 1440 632" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none;">
+          <path fill="var(--shape-bg, #741B26)" d="M 0 0 C 50 30, 120 65, 138 105 C 145 125, 145 160, 150 185 C 158 220, 175 255, 200 278 C 220 296, 232 308, 240 335 C 248 365, 248 405, 272 440 C 305 485, 360 492, 460 510 C 565 528, 695 540, 720 590 C 745 540, 875 528, 980 510 C 1080 492, 1135 485, 1168 440 C 1192 405, 1192 365, 1200 335 C 1208 308, 1220 296, 1240 278 C 1265 255, 1282 220, 1290 185 C 1295 160, 1295 125, 1302 105 C 1320 65, 1390 30, 1440 0 Z" />
+        </svg>
+        <div class="organic-shape-content">
+          <h1 class="organic-shape-title"><span class="kinetic-mask"><span class="kinetic-item">Metodo, strategia e visione visiva</span></span></h1>
+          <div class="shape-columns">
+            <article class="organic-shape-column">
+              <span class="organic-shape-index"><span class="kinetic-mask"><span class="kinetic-item">(01)</span></span></span>
+              <h2 class="organic-shape-column-title"><span class="kinetic-mask"><span class="kinetic-item">Architettura di Marca</span></span></h2>
+              <p class="fade-rise-item">Disegno l'architettura della marca con rigore, chiarezza e personalità visiva. Credo che l'identità di marca sia una disciplina di precisione prima che di ornamento. Non cerco mai la decorazione fine a se stessa, ma la sintesi visiva capace di tradurre la complessità strategica in una forma inconfondibile.</p>
+              <p class="fade-rise-item">Collaboro a stretto contatto con direttori creativi, fondatori e agenzie per sviluppare linguaggi visivi capaci di resistere alle mode passeggere. Ogni progetto nasce da un'analisi rigorosa della materia e si sviluppa in un sistema modulare coerente.</p>
+            </article>
+            <article class="organic-shape-column">
+              <span class="organic-shape-index"><span class="kinetic-mask"><span class="kinetic-item">(02)</span></span></span>
+              <h2 class="organic-shape-column-title"><span class="kinetic-mask"><span class="kinetic-item">Prospettiva Ibrida</span></span></h2>
+              <p class="fade-rise-item">Con una solida base strategica in Marketing e Turismo e una specializzazione sul campo come Brand Designer, ho sviluppato una prospettiva ibrida. Il mio approccio al design non è mai puramente estetico, ma sempre guidato dai dati e dal posizionamento di mercato. So come comunicare idee complesse attraverso sistemi visivi puliti e rigorosi.</p>
+            </article>
+            <article class="organic-shape-column">
+              <span class="organic-shape-index"><span class="kinetic-mask"><span class="kinetic-item">(03)</span></span></span>
+              <h2 class="organic-shape-column-title"><span class="kinetic-mask"><span class="kinetic-item">Direzione Artistica</span></span></h2>
+              <p class="fade-rise-item">Il mio obiettivo è la direzione artistica. Sono metodico, abituato ad analizzare i dettagli (dalle performance web alle gerarchie tipografiche) e so come mantenere la coerenza di un marchio su ogni touchpoint. Cerco progetti e collaborazioni dove il rigore strategico incontra l'audacia visiva.</p>
+            </article>
+            <article class="organic-shape-column">
+              <span class="organic-shape-index"><span class="kinetic-mask"><span class="kinetic-item">(04)</span></span></span>
+              <h2 class="organic-shape-column-title"><span class="kinetic-mask"><span class="kinetic-item">Dati &amp; Esperienza</span></span></h2>
+              <p class="fade-rise-item">L'esperienza in agenzia digitale e sul campo mi ha insegnato a leggere i numeri dietro le campagne e a tradurli in direzioni creative. Costruisco identità visive, curo il copywriting e ottimizzo l'esperienza dell'utente. Non mi limito a disegnare grafiche, ma progetto la voce e l'immagine di un brand affinché converta e si distingua.</p>
+            </article>
+          </div>
+          <div class="organic-shape-tagline">
+            <span class="shape-tagline-line-1 fade-rise-item">La strategia è la base</span>
+            <span class="shape-tagline-line-2 fade-rise-item">Dalla teoria alla forma</span>
+            <span class="shape-tagline-line-3 fade-rise-item">Esplora i progetti</span>
+            <span class="tagline-chevron-wrap" aria-hidden="true">
+              <svg class="tagline-chevron-down fade-rise-item" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="2,2 16,18.68 30,2" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" />
+              </svg>
+            </span>
+          </div>
+        </div>
+      </section>
+    </section>
+        <!-- ==========================================================================
+         SELECTED WORKS (ACCORDION SLIDER — 6 PROGETTI IN LOOP INFINITO)
+         ========================================================================== -->
+    <section id="progetti" class="works-section accordion-section">
+      <div class="container">
+        <div class="editorial-bar" aria-live="polite">
+          <div class="editorial-col-index">
+            <span class="editorial-index"><span class="kinetic-mask-inline"><span class="kinetic-item" id="editorialIndex">(01)</span></span></span>
+          </div>
+          <div class="editorial-col-title">
+            <div class="editorial-mask editorial-title-mask">
+              <h3 class="editorial-title"><span class="kinetic-mask-inline"><span class="kinetic-item" id="editorialTitle" style="color: #ED4E54;">Mani d'oro</span></span></h3>
+            </div>
+          </div>
+          <div class="editorial-col-desc">
+            <div class="editorial-mask editorial-desc-mask">
+              <p class="editorial-desc fade-rise-item" id="editorialDesc">Esperienza di lusso per co-creare ceramiche con i maestri.</p>
+            </div>
+          </div>
+          <div class="editorial-col-action">
+            <a href="#contatto" class="editorial-link" id="editorialLink">
+              <span class="editorial-link-text"><span class="kinetic-mask-inline"><span class="kinetic-item">SCOPRI DI PIÙ</span></span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-slider-wrap" id="accordionSliderWrap" role="region" aria-label="Carosello orizzontale opere selezionate">
+        <div class="accordion-track" id="accordionTrack">
+          <!-- PROGETTO 01 -->
+          <article class="accordion-card is-active fade-rise-item" data-project-id="01" data-title="Mani d'oro" data-desc="Esperienza di lusso per co-creare ceramiche con i maestri." data-project-accent="#ED4E54" data-link="#contatto" data-cursor="Vedi 01">
+            <div class="card-media-box">
+              <img src="assets/projects/mani-doro.webp" alt="Mani d'Oro" class="media-placeholder-graphic" loading="eager" decoding="async">
+            </div>
+          </article>
+
+          <!-- PROGETTO 02 -->
+          <article class="accordion-card fade-rise-item" data-project-id="02" data-title="CineSummerLake" data-desc="Format di cinema drive-in estivo sui laghi italiani." data-project-accent="#66C7CB" data-link="#contatto" data-cursor="Vedi 02">
+            <div class="card-media-box">
+              <img src="assets/projects/cinesummerlake.webp" alt="CineSummerLake" class="media-placeholder-graphic" loading="eager" decoding="async">
+            </div>
+          </article>
+
+          <!-- PROGETTO 03 -->
+          <article class="accordion-card fade-rise-item" data-project-id="03" data-title="Umbrian Forge Cycle" data-desc="Identità per bici artigianali umbre tra forza e natura." data-project-accent="#88B572" data-link="#contatto" data-cursor="Vedi 03">
+            <div class="card-media-box">
+              <img src="assets/projects/umbrian-forge-cycle.webp" alt="Umbrian Forge Cycle" class="media-placeholder-graphic" loading="eager" decoding="async">
+            </div>
+          </article>
+
+          <!-- PROGETTO 04 -->
+          <article class="accordion-card fade-rise-item" data-project-id="04" data-title="Hotel Asisium" data-desc="Sito web per hotel di lusso, spa, eventi e business umbro." data-project-accent="#FAD157" data-link="#contatto" data-cursor="Vedi 04">
+            <div class="card-media-box">
+              <img src="assets/projects/hotel-asisium.webp" alt="Hotel Asisium" class="media-placeholder-graphic" loading="eager" decoding="async">
+            </div>
+          </article>
+
+          <!-- PROGETTO 05 -->
+          <article class="accordion-card fade-rise-item" data-project-id="05" data-title="Santoni" data-desc="Descrizione segnaposto pronta da personalizzare." data-project-accent="#3D3BB8" data-link="#contatto" data-cursor="Vedi 05">
+            <div class="card-media-box">
+              <svg class="media-placeholder-graphic" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Santoni visual">
+                    <rect width="100%" height="100%" fill="#DDD9CE"/>
+                    <line x1="100" y1="100" x2="800" y2="500" stroke="#0D0E10" stroke-width="1" opacity="0.2"/>
+                    <line x1="100" y1="500" x2="800" y2="100" stroke="#0D0E10" stroke-width="1" opacity="0.2"/>
+                    <circle cx="450" cy="300" r="120" stroke="#0D0E10" stroke-width="1.5" fill="none"/>
+                    <text x="450" y="295" font-family="'Syne', sans-serif" font-size="22" font-weight="700" fill="#0D0E10" text-anchor="middle" letter-spacing="3">SANTONI</text>
+                    <text x="450" y="330" font-family="'Inter Tight', sans-serif" font-size="12" font-weight="600" fill="#8A8984" text-anchor="middle">DIGITAL CURATION &bull; 2025</text>
+                  </svg>
+            </div>
+          </article>
+
+          <!-- PROGETTO 06 -->
+          <article class="accordion-card fade-rise-item" data-project-id="06" data-title="Pirati in Viaggio" data-desc="Rebranding flat con palette tropicale e tono ironico." data-project-accent="#F59E1B" data-link="#contatto" data-cursor="Vedi 06">
+            <div class="card-media-box">
+              <img src="assets/projects/pirati-in-viaggio.webp" alt="Pirati in Viaggio" class="media-placeholder-graphic" loading="eager" decoding="async">
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer id="contatto" class="page-footer">
+    <a href="#contatto" class="contacts-link fade-rise-item">
+      <span class="contacts-link-text"><span class="kinetic-mask-inline"><span class="kinetic-item">CONTATTI</span></span></span>
+    </a>
+  </footer>
+
+  <!-- CDN Scripts: Lenis (Smooth Scroll) & GSAP (Animations) -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Application Logic -->
+  <script src="main.js"></script>
+  <div class="paper-grain-overlay" aria-hidden="true"><canvas id="paper-grain-canvas"></canvas></div>
+</body>
+</html>
